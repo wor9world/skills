@@ -60,6 +60,12 @@
       "category": "productivity",
       "path": "categories/productivity/project-context-keeper/SKILL.md",
       "description": "Maintain accurate project continuity by extracting constraints and decisions from authoritative project sources, detecting stale context, and producing compact handoffs without inventing status."
+    },
+    {
+      "id": "ui",
+      "category": "engineering",
+      "path": "categories/engineering/ui/SKILL.md",
+      "description": "Design, implement, and review production-quality user interfaces, covering UX flows, component architecture, responsive behavior, accessibility, visual consistency, and interaction states."
     }
   ]
 }
